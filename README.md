@@ -1,5 +1,8 @@
 # Trójki PPP i specjalne P₂ pod hipotezą Batemana–Horna / PPP triples and special P₂ under Bateman–Horn
 
+> **GitHub Pages:** [Polski](https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html) · [English](https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html) — abstrakty, cytowanie i formalizacja Lean 4 / abstracts, citation, and Lean 4 formalization.
+> **Zenodo — rekord zbiorczy / collection record:** [10.5281/zenodo.24939049](https://doi.org/10.5281/zenodo.24939049).
+
 **Adam Berger** · [Polski](#polski) · [English](#english)
 
 > **Dowód warunkowy / Conditional proof.** Wnioski o nieskończoności i o trafieniu w każdym dostatecznie późnym oknie wymagają odpowiedniej postaci hipotezy Batemana–Horna (BH). Lean sprawdza te implikacje wraz z ich jawnymi przesłankami, nie dowodzi samej hipotezy. / Infinitude and hits in every sufficiently late window rely on the relevant Bateman–Horn instance. Lean checks the implications with their stated assumptions; it does not prove the conjecture.

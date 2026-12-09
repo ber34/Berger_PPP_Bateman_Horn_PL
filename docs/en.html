@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A conditional proof of the infinitude and localization of PPP states and special right semiprimes P₂ — The Cross Rule, exact CRT counting, and the CL compensation lemma under the Bateman–Horn conjecture</title>
+<link rel="stylesheet" href="style.css">
+<meta name="citation_title" content="A conditional proof of the infinitude and localization of PPP states and special right semiprimes P₂ — The Cross Rule, exact CRT counting, and the CL compensation lemma under the Bateman–Horn conjecture">
+<meta name="citation_author" content="Adam Berger">
+<meta name="citation_publication_date" content="2026/12/09">
+<meta name="citation_pdf_url" content="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/Berger_PPP_Bateman_Horn_EN.pdf">
+<meta name="citation_language" content="en">
+<meta name="description" content="Conditional proof — Infinitude and hits in every sufficiently large window rely on the relevant instances of the Bateman–Horn conjecture. This is not an unconditional proof of the twin prime conjecture. Lean 4.">
+<meta name="keywords" content="twin primes, semiprimes, Cross Rule, CRT, Lean 4, formalization">
+<link rel="canonical" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html">
+<link rel="alternate" hreflang="pl" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html">
+<link rel="alternate" hreflang="en" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html#article",
+  "url": "https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html",
+  "headline": "A conditional proof of the infinitude and localization of PPP states and special right semiprimes P₂ — The Cross Rule, exact CRT counting, and the CL compensation lemma under the Bateman–Horn conjecture",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Berger"
+  },
+  "inLanguage": "en",
+  "datePublished": "2026-12-09",
+  "abstract": "We consider the system L(m) = 6m − 1, C(m) = 12m² − 1, R(m) = 6m + 1, linked by the identity L(m)R(m) = 3C(m) + 2. We establish unconditionally the equivalence between a full PPP state and a pair of exact semiprimes at distance 2, and between a special right P₂ and primality of both arms. We define the exact window a \u003c m \u003c √(3a² + a + 1/6) and a two-stage primality filter. CRT counting yields the exact decomposition N P (a) = M 0 (a) + R(a). Assuming the Bateman–Horn conjecture (BH) for the corresponding polynomial families, we derive asymptotics for the counts of PPP and special right P₂ in this window. For full PPP we obtain the conditional CL compensation lemma: N P (a)/M 0 (a) → e 3γ /8, R(a)/M 0 (a) → e 3γ /8 − 1. Consequently every sufficiently large window contains a PPP state, hence a special right semiprime and a twin-prime pair. We present exact numerical values and locations at three scales, a finite computational audit, and the scope of the verified Lean 4 formalization. The infinitude result is conditional.",
+  "keywords": "twin primes, semiprimes, Cross Rule, CRT, Lean 4, formalization",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/Berger_PPP_Bateman_Horn_EN.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Cross of prime number occurrences - prime number geometric exclusion field",
+    "url": "https://doi.org/10.5281/zenodo.24939049",
+    "identifier": "10.5281/zenodo.24939049"
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PPP_Bateman_Horn_PL.lean",
+      "inLanguage": "pl",
+      "url": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_PL.lean",
+      "codeRepository": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL",
+      "programmingLanguage": "Lean 4",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Berger"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PPP_Bateman_Horn_EN.lean",
+      "inLanguage": "en",
+      "url": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_EN.lean",
+      "codeRepository": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL",
+      "programmingLanguage": "Lean 4",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Berger"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body><main>
+<nav aria-label="Language"><a href="./">Both versions</a><a href="pl.html" hreflang="pl" lang="pl">Polski</a><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a></nav>
+<article>
+<header><h1>A conditional proof of the infinitude and localization of PPP states and special right semiprimes P₂</h1><p class="subtitle">The Cross Rule, exact CRT counting, and the CL compensation lemma under the Bateman–Horn conjecture</p>
+<p class="meta"><strong>Adam Berger</strong> · Manuscript date: <time datetime="2026-12-09">2026-12-09</time></p></header>
+<p class="status"><strong>Conditional proof.</strong> Infinitude and hits in every sufficiently large window rely on the relevant instances of the Bateman–Horn conjecture. This is not an unconditional proof of the twin prime conjecture.</p>
+<p class="links"><a href="Berger_PPP_Bateman_Horn_EN.pdf"><strong>PDF (EN)</strong></a><a href="Berger_PPP_Bateman_Horn_PL.pdf">PDF (PL)</a></p>
+<section><h2>Abstract</h2><p>We consider the system L(m) = 6m − 1, C(m) = 12m² − 1, R(m) = 6m + 1, linked by the identity L(m)R(m) = 3C(m) + 2. We establish unconditionally the equivalence between a full PPP state and a pair of exact semiprimes at distance 2, and between a special right P₂ and primality of both arms. We define the exact window a &lt; m &lt; √(3a² + a + 1/6) and a two-stage primality filter. CRT counting yields the exact decomposition N<sub>P</sub>(a) = M<sub>0</sub>(a) + R(a). Assuming the Bateman–Horn conjecture (BH) for the corresponding polynomial families, we derive asymptotics for the counts of PPP and special right P₂ in this window. For full PPP we obtain the conditional CL compensation lemma:</p><p class="formula">N<sub>P</sub>(a)/M<sub>0</sub>(a) → e<sup>3γ</sup>/8, R(a)/M<sub>0</sub>(a) → e<sup>3γ</sup>/8 − 1.</p><p>Consequently every sufficiently large window contains a PPP state, hence a special right semiprime and a twin-prime pair. We present exact numerical values and locations at three scales, a finite computational audit, and the scope of the verified Lean 4 formalization. The infinitude result is conditional.</p></section>
+<section><h2>Lean 4 formalization</h2><p>Lean 4 formalizes the stated results and implications with their explicit assumptions; it does not prove the conjecture itself.</p>
+<ul><li><a href="https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_PL.lean" hreflang="pl">PPP_Bateman_Horn_PL.lean</a></li><li><a href="https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_EN.lean" hreflang="en">PPP_Bateman_Horn_EN.lean</a></li></ul></section>
+<section><h2>How to cite</h2><p>Berger, A. (2026). <cite>A conditional proof of the infinitude and localization of PPP states and special right semiprimes P₂ — The Cross Rule, exact CRT counting, and the CL compensation lemma under the Bateman–Horn conjecture</cite>. <a href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html">https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html</a></p>
+<p><a href="https://doi.org/10.5281/zenodo.24939049">Zenodo archive (collection record): 10.5281/zenodo.24939049</a><br>The DOI identifies the collection containing both papers, not this article individually.</p></section>
+</article>
+</main></body>
+</html>

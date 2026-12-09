@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warunkowy dowód nieskończoności i lokalizacji stanów PPP oraz specjalnych prawych semipierwszych P₂ — Reguła Krzyża, dokładny rachunek CRT i lemat kompensacji CL pod hipotezą Batemana–Horna</title>
+<link rel="stylesheet" href="style.css">
+<meta name="citation_title" content="Warunkowy dowód nieskończoności i lokalizacji stanów PPP oraz specjalnych prawych semipierwszych P₂ — Reguła Krzyża, dokładny rachunek CRT i lemat kompensacji CL pod hipotezą Batemana–Horna">
+<meta name="citation_author" content="Adam Berger">
+<meta name="citation_publication_date" content="2026/12/09">
+<meta name="citation_pdf_url" content="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/Berger_PPP_Bateman_Horn_PL.pdf">
+<meta name="citation_language" content="pl">
+<meta name="description" content="Dowód warunkowy — Wnioski o nieskończoności i trafieniu w każdym dostatecznie dużym oknie wymagają odpowiednich przypadków hipotezy Batemana–Horna. Nie jest to bezwarunkowy dowód hipotezy liczb pierwszych bliźniaczych. Lean 4.">
+<meta name="keywords" content="liczby pierwsze bliźniacze, semipierwsze, Reguła Krzyża, CRT, Lean 4, formalizacja">
+<link rel="canonical" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html">
+<link rel="alternate" hreflang="pl" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html">
+<link rel="alternate" hreflang="en" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html#article",
+  "url": "https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html",
+  "headline": "Warunkowy dowód nieskończoności i lokalizacji stanów PPP oraz specjalnych prawych semipierwszych P₂ — Reguła Krzyża, dokładny rachunek CRT i lemat kompensacji CL pod hipotezą Batemana–Horna",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Berger"
+  },
+  "inLanguage": "pl",
+  "datePublished": "2026-12-09",
+  "abstract": "Rozpatrujemy układ L(m) = 6m − 1, C(m) = 12m² − 1, R(m) = 6m + 1 związany tożsamością L(m)R(m) = 3C(m) + 2. Udowadniamy bezwarunkowo równoważność pełnego stanu PPP z parą dokładnych semipierwszych odległych o 2, a prawego specjalnego P₂ z pierwszością obu ramion. Definiujemy dokładne okno a \u003c m \u003c √(3a² + a + 1/6) i dwustopniowy filtr pierwszości. Rachunek CRT daje ścisły rozkład N P (a) = M 0 (a) + R(a). Przyjmując hipotezę Batemana–Horna (BH) dla odpowiednich rodzin wielomianów, wyprowadzamy asymptotyki liczebności PPP i prawych specjalnych P₂ w tym oknie. Dla pełnego PPP otrzymujemy warunkowy lemat kompensacji CL: N P (a)/M 0 (a) → e 3γ /8, R(a)/M 0 (a) → e 3γ /8 − 1. W konsekwencji każde dostatecznie duże okno zawiera PPP, a tym samym specjalną prawą semipierwszą i parę pierwszych bliźniaczych. Przedstawiamy dokładne wartości i położenia stanów w trzech skalach, skończony audyt obliczeniowy oraz zakres zweryfikowanej formalizacji Lean 4. Wynik o nieskończoności jest warunkowy.",
+  "keywords": "liczby pierwsze bliźniacze, semipierwsze, Reguła Krzyża, CRT, Lean 4, formalizacja",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/Berger_PPP_Bateman_Horn_PL.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Cross of prime number occurrences - prime number geometric exclusion field",
+    "url": "https://doi.org/10.5281/zenodo.24939049",
+    "identifier": "10.5281/zenodo.24939049"
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PPP_Bateman_Horn_PL.lean",
+      "inLanguage": "pl",
+      "url": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_PL.lean",
+      "codeRepository": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL",
+      "programmingLanguage": "Lean 4",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Berger"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PPP_Bateman_Horn_EN.lean",
+      "inLanguage": "en",
+      "url": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_EN.lean",
+      "codeRepository": "https://github.com/ber34/Berger_PPP_Bateman_Horn_PL",
+      "programmingLanguage": "Lean 4",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Berger"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body><main>
+<nav aria-label="Language"><a href="./">Obie wersje</a><a href="pl.html" hreflang="pl" lang="pl" aria-current="page">Polski</a><a href="en.html" hreflang="en" lang="en">English</a></nav>
+<article>
+<header><h1>Warunkowy dowód nieskończoności i lokalizacji stanów PPP oraz specjalnych prawych semipierwszych P₂</h1><p class="subtitle">Reguła Krzyża, dokładny rachunek CRT i lemat kompensacji CL pod hipotezą Batemana–Horna</p>
+<p class="meta"><strong>Adam Berger</strong> · Data manuskryptu: <time datetime="2026-12-09">2026-12-09</time></p></header>
+<p class="status"><strong>Dowód warunkowy.</strong> Wnioski o nieskończoności i trafieniu w każdym dostatecznie dużym oknie wymagają odpowiednich przypadków hipotezy Batemana–Horna. Nie jest to bezwarunkowy dowód hipotezy liczb pierwszych bliźniaczych.</p>
+<p class="links"><a href="Berger_PPP_Bateman_Horn_PL.pdf"><strong>PDF (PL)</strong></a><a href="Berger_PPP_Bateman_Horn_EN.pdf">PDF (EN)</a></p>
+<section><h2>Streszczenie</h2><p>Rozpatrujemy układ L(m) = 6m − 1, C(m) = 12m² − 1, R(m) = 6m + 1 związany tożsamością L(m)R(m) = 3C(m) + 2. Udowadniamy bezwarunkowo równoważność pełnego stanu PPP z parą dokładnych semipierwszych odległych o 2, a prawego specjalnego P₂ z pierwszością obu ramion. Definiujemy dokładne okno a &lt; m &lt; √(3a² + a + 1/6) i dwustopniowy filtr pierwszości. Rachunek CRT daje ścisły rozkład N<sub>P</sub>(a) = M<sub>0</sub>(a) + R(a). Przyjmując hipotezę Batemana–Horna (BH) dla odpowiednich rodzin wielomianów, wyprowadzamy asymptotyki liczebności PPP i prawych specjalnych P₂ w tym oknie. Dla pełnego PPP otrzymujemy warunkowy lemat kompensacji CL:</p><p class="formula">N<sub>P</sub>(a)/M<sub>0</sub>(a) → e<sup>3γ</sup>/8, R(a)/M<sub>0</sub>(a) → e<sup>3γ</sup>/8 − 1.</p><p>W konsekwencji każde dostatecznie duże okno zawiera PPP, a tym samym specjalną prawą semipierwszą i parę pierwszych bliźniaczych. Przedstawiamy dokładne wartości i położenia stanów w trzech skalach, skończony audyt obliczeniowy oraz zakres zweryfikowanej formalizacji Lean 4. Wynik o nieskończoności jest warunkowy.</p></section>
+<section><h2>Formalizacja w Lean 4</h2><p>Lean 4 formalizuje wskazane wyniki i implikacje wraz z ich jawnymi przesłankami; nie dowodzi samej hipotezy.</p>
+<ul><li><a href="https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_PL.lean" hreflang="pl">PPP_Bateman_Horn_PL.lean</a></li><li><a href="https://github.com/ber34/Berger_PPP_Bateman_Horn_PL/blob/91e8ab21b47663a6405b8b1e926a13acd6805f42/PPP_Bateman_Horn_EN.lean" hreflang="en">PPP_Bateman_Horn_EN.lean</a></li></ul></section>
+<section><h2>Cytowanie</h2><p>Berger, A. (2026). <cite>Warunkowy dowód nieskończoności i lokalizacji stanów PPP oraz specjalnych prawych semipierwszych P₂ — Reguła Krzyża, dokładny rachunek CRT i lemat kompensacji CL pod hipotezą Batemana–Horna</cite>. <a href="https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html">https://ber34.github.io/Berger_PPP_Bateman_Horn_PL/pl.html</a></p>
+<p><a href="https://doi.org/10.5281/zenodo.24939049">Archiwum Zenodo (rekord zbiorczy): 10.5281/zenodo.24939049</a><br>DOI wskazuje na rekord obejmujący obie prace, nie na ten artykuł osobno.</p></section>
+</article>
+</main></body>
+</html>
