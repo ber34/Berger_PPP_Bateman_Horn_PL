@@ -9,6 +9,15 @@
 
 ## Polski
 
+### Co znajduje się w repozytorium?
+
+| Plik | Zawartość |
+|---|---|
+| [`Berger_PPP_Bateman_Horn_PL.pdf`](Berger_PPP_Bateman_Horn_PL.pdf) | Artykuł po polsku: Stany PPP, specjalne prawe semipierwsze, okna CRT i kompensacja CL pod hipotezą Batemana–Horna. |
+| [`Berger_PPP_Bateman_Horn_EN.pdf`](Berger_PPP_Bateman_Horn_EN.pdf) | Artykuł po angielsku: Stany PPP, specjalne prawe semipierwsze, okna CRT i kompensacja CL pod hipotezą Batemana–Horna. |
+| [`PPP_Bateman_Horn_PL.lean`](PPP_Bateman_Horn_PL.lean) | Formalizacja w Lean 4 z polskimi komentarzami. |
+| [`PPP_Bateman_Horn_EN.lean`](PPP_Bateman_Horn_EN.lean) | Formalizacja w Lean 4 z angielskimi komentarzami. |
+
 Dla $m\ge1$ rozważamy $L=6m-1$, $C=12m^2-1$ i $R=6m+1$. Niech $N=3C$, a $Q=LR=N+2$. **PPP** oznacza, że wszystkie trzy wartości są pierwsze. Wówczas $N$ i $Q$ są półpierwsze, a $(L,R)$ jest parą bliźniaczą. Do **specjalnego prawego P₂** wystarcza pierwszość ramion; gdy środek jest złożony, otrzymujemy **PCP**, nie PPP. Półpierwsza ma dokładnie dwa czynniki pierwsze liczone z krotnością.
 
 ### Punkt 13 — łańcuch wniosków
@@ -52,6 +61,15 @@ Niebieskie punkty to specjalne prawe P₂, zielone romby to pełne PPP. Rysunki 
 ![Okno od 100012: pełny zakres i powiększenie początku](grafiki/window-100012-pl.png)
 
 ## English
+
+### What’s in this repository?
+
+| File | Contents |
+|---|---|
+| [`Berger_PPP_Bateman_Horn_EN.pdf`](Berger_PPP_Bateman_Horn_EN.pdf) | English paper: PPP states, special right semiprimes, CRT windows, and CL compensation under the Bateman–Horn conjecture. |
+| [`Berger_PPP_Bateman_Horn_PL.pdf`](Berger_PPP_Bateman_Horn_PL.pdf) | Polish paper: PPP states, special right semiprimes, CRT windows, and CL compensation under the Bateman–Horn conjecture. |
+| [`PPP_Bateman_Horn_EN.lean`](PPP_Bateman_Horn_EN.lean) | Lean 4 formalization with English comments. |
+| [`PPP_Bateman_Horn_PL.lean`](PPP_Bateman_Horn_PL.lean) | Lean 4 formalization with Polish comments. |
 
 For $m\ge1$, let $L=6m-1$, $C=12m^2-1$, $R=6m+1$, $N=3C$, and $Q=LR=N+2$. **PPP** means all three values are prime. Then $N$ and $Q$ are semiprimes and $(L,R)$ is a twin-prime pair. A **special right P₂** requires both arms to be prime, but not the centre. Prime arms with a composite centre give **PCP**, not PPP. A semiprime has exactly two prime factors counted with multiplicity.
 
